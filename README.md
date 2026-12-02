@@ -5,6 +5,8 @@ FileMaker Agentic Development Kit (ADK). A project that follows it gets these ru
 ADK's built-in baseline, so your coding agent names and builds things the CadenceUX way and
 cites the rules when it reviews work.
 
+**Learn more:** [Lesson 05: Claris ADK and Your FileMaker Skills](https://www.cadenceux.com.au/academy/claris-adk-filemaker-skills) and [Lesson 08: FileMaker Skills Orchestrator](https://www.cadenceux.com.au/academy/filemaker-skills-orchestrator), in the free Train Your FileMaker AI Agent class.
+
 | File | What it sets |
 |---|---|
 | `standards/naming.md` | `Domain: Action` script names, dot-notation fields (`Address.City`) and table occurrences (`Invoice.Contact`), `_g` for globals |
